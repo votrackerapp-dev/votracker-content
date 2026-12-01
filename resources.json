@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "announcements": [
     {
       "id": "welcome-featured",
@@ -130,15 +130,6 @@
       "startAt": "2026-12-08T21:00:00-08:00",
       "endAt": "2026-12-08T23:00:00-08:00",
       "registrationURL": "https://www.realvoicela.com/service-page/guest-director-workshop-with-sébastien-croteau"
-    },
-    {
-      "id": "realvoice-8681f0edf193",
-      "title": "ONLINE Level Two Video Game Intensive",
-      "provider": "realvoicela",
-      "host": "Real Voice LA",
-      "startAt": "2026-11-23T14:00:00-08:00",
-      "endAt": "2026-11-23T16:00:00-08:00",
-      "registrationURL": "https://www.realvoicela.com/service-page/online-level-two-video-game-intensive"
     },
     {
       "id": "realvoice-57a781160645",
