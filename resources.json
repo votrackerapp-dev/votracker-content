@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "announcements": [
     {
       "id": "welcome-featured",
@@ -109,8 +109,8 @@
       "title": "Events",
       "provider": "halp_academy",
       "host": "HALP Academy",
-      "startAt": "2026-12-01T18:30:00-08:00",
-      "endAt": "2026-12-01T20:30:00-08:00",
+      "startAt": "2026-12-06T10:30:00-08:00",
+      "endAt": "2026-12-06T12:30:00-08:00",
       "registrationURL": "https://halpacademy.com/events/"
     },
     {
@@ -184,15 +184,6 @@
       "startAt": "2027-01-06T18:30:00-08:00",
       "endAt": "2027-01-06T20:30:00-08:00",
       "registrationURL": "https://www.realvoicela.com/service-page/january-in-person-commercial-bootcamp-w-craig"
-    },
-    {
-      "id": "vodojo-5d68b16537d3",
-      "title": "Ask The Sensei With Ian Cardoni",
-      "provider": "thevodojo",
-      "host": "The VO Dojo",
-      "startAt": "2026-12-02T10:00:00-08:00",
-      "endAt": "2026-12-02T11:15:00-08:00",
-      "registrationURL": "https://www.thevodojo.com/new-events/ask-the-sensei-with-ian-cardoni"
     }
   ],
   "sections": [
