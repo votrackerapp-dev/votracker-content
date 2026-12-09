@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "announcements": [
     {
       "id": "welcome-featured",
@@ -134,15 +134,6 @@
       "startAt": "2026-12-08T21:00:00-08:00",
       "endAt": "2026-12-08T23:00:00-08:00",
       "registrationURL": "https://www.realvoicela.com/service-page/guest-director-workshop-with-sébastien-croteau"
-    },
-    {
-      "id": "realvoice-57a781160645",
-      "title": "DECEMBER - ONLINE Intro to Voiceover",
-      "provider": "realvoicela",
-      "host": "Real Voice LA",
-      "startAt": "2026-12-01T14:00:00-08:00",
-      "endAt": "2026-12-01T16:00:00-08:00",
-      "registrationURL": "https://www.realvoicela.com/service-page/december-online-intro-to-voiceover"
     },
     {
       "id": "realvoice-64c125d654be",
