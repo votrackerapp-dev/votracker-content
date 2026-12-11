@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "announcements": [
     {
       "id": "welcome-featured",
@@ -99,13 +99,16 @@
     },
     {
       "id": "soundon-96d493c14265",
-      "title": "12.12.26 - VO Pajama Party with Kirsten Day!",
+      "title": "12.12.26 - VO Pajama Party with Kirsten Day! [SOLD OUT]",
       "provider": "soundonstudio",
       "host": "Sound On Studio",
       "startAt": "2026-12-12T10:00:00-08:00",
       "endAt": "2026-12-12T12:00:00-08:00",
       "registrationURL": "https://www.soundonstudio.com/classsignup/p/vo-pajama-party-with-kirsten-day-51221-4wj88",
-      "venue": "Zoom"
+      "venue": "Zoom",
+      "soldOut": true,
+      "badgeText": "Sold Out",
+      "badgeColor": "#D32F2F"
     },
     {
       "id": "soundon-48f421d91643",
