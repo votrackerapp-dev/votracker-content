@@ -98,6 +98,46 @@
       "badgeColor": "#D32F2F"
     },
     {
+      "id": "soundon-a33de329f432",
+      "title": "1.28.27 - Video Games with Stephanie Southerland! \"Getting out of your head, and exploring your range!\"",
+      "provider": "soundonstudio",
+      "host": "Sound On Studio",
+      "startAt": "2027-01-28T18:00:00-08:00",
+      "endAt": "2027-01-28T21:00:00-08:00",
+      "registrationURL": "https://www.soundonstudio.com/classsignup/p/51326-video-games-with-stephanie-southerland",
+      "venue": "Zoom"
+    },
+    {
+      "id": "soundon-4565e209b66b",
+      "title": "1.25.27 - Casting Commercials: Empower-UP Your Reads with Jayme Mantos!",
+      "provider": "soundonstudio",
+      "host": "Sound On Studio",
+      "startAt": "2027-01-25T18:00:00-08:00",
+      "endAt": "2027-01-25T21:00:00-08:00",
+      "registrationURL": "https://www.soundonstudio.com/classsignup/p/12824-casting-commercial-voiceover-finding-empowerment-behind-the-mic-with-jayme-mantos",
+      "venue": "Zoom"
+    },
+    {
+      "id": "soundon-bb6feae46253",
+      "title": "1.23.27 - Anime and Video Games with Chris Hackney!",
+      "provider": "soundonstudio",
+      "host": "Sound On Studio",
+      "startAt": "2027-01-23T11:00:00-08:00",
+      "endAt": "2027-01-23T14:00:00-08:00",
+      "registrationURL": "https://www.soundonstudio.com/classsignup/p/characters-for-anime-and-interactive-with-chris-hackney-103021-ls3kn",
+      "venue": "Zoom"
+    },
+    {
+      "id": "soundon-39f980a2a628",
+      "title": "1.17.27 - What Directors Want with Christian La Monte!",
+      "provider": "soundonstudio",
+      "host": "Sound On Studio",
+      "startAt": "2027-01-17T10:00:00-08:00",
+      "endAt": "2027-01-17T13:00:00-08:00",
+      "registrationURL": "https://www.soundonstudio.com/classsignup/p/what-directors-want-with-christian-la-monte-82822",
+      "venue": "Zoom"
+    },
+    {
       "id": "halp-14293ec00dbc",
       "title": "Events",
       "provider": "halp_academy",
