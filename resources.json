@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "announcements": [
     {
       "id": "welcome-featured",
@@ -148,15 +148,6 @@
       "startAt": "2027-01-12T18:30:00-08:00",
       "endAt": "2027-01-12T20:30:00-08:00",
       "registrationURL": "https://halpacademy.com/events/"
-    },
-    {
-      "id": "realvoice-64c125d654be",
-      "title": "December - ONLINE - Auditioning for Video Games",
-      "provider": "realvoicela",
-      "host": "Real Voice LA",
-      "startAt": "2026-12-14T18:00:00-08:00",
-      "endAt": "2026-12-14T21:00:00-08:00",
-      "registrationURL": "https://www.realvoicela.com/service-page/december-online-auditioning-for-video-games"
     },
     {
       "id": "realvoice-1ed80a923bea",
