@@ -186,6 +186,30 @@
       "registrationURL": "https://www.realvoicela.com/service-page/january-in-person-commercial-bootcamp-w-craig"
     },
     {
+      "id": "vodojo-85b7d684ae21",
+      "title": "You Should Do Voiceover January 2027 Sold Out [SOLD OUT]",
+      "provider": "thevodojo",
+      "host": "The VO Dojo",
+      "startAt": "2027-01-04T15:00:00-08:00",
+      "endAt": "2027-01-04T17:00:00-08:00",
+      "registrationURL": "https://www.thevodojo.com/new-events/you-should-do-voiceover-january-2027-sold-out",
+      "soldOut": true,
+      "badgeText": "Sold Out",
+      "badgeColor": "#D32F2F"
+    },
+    {
+      "id": "vodojo-02bfd4aaf57c",
+      "title": "Ask The Sensei With Emily Sun [SOLD OUT]",
+      "provider": "thevodojo",
+      "host": "The VO Dojo",
+      "startAt": "2027-01-06T10:00:00-08:00",
+      "endAt": "2027-01-06T12:00:00-08:00",
+      "registrationURL": "https://www.thevodojo.com/new-events/ask-the-sensei-with-emily-sun",
+      "soldOut": true,
+      "badgeText": "Sold Out",
+      "badgeColor": "#D32F2F"
+    },
+    {
       "id": "vodojo-07ae150e2fec",
       "title": "Thursday January 14Th Vo Pro Fight Club Animation With Laura Lopez",
       "provider": "thevodojo",
@@ -193,6 +217,15 @@
       "startAt": "2027-01-14T17:30:00-08:00",
       "endAt": "2027-01-14T19:30:00-08:00",
       "registrationURL": "https://www.thevodojo.com/new-events/thursday-january-14th-vo-pro-fight-club-animation-with-laura-lopez"
+    },
+    {
+      "id": "vodojo-56e2eff48fcf",
+      "title": "Get To Know Vo Ready Set Book 2027 With Valorie Hubbard",
+      "provider": "thevodojo",
+      "host": "The VO Dojo",
+      "startAt": "2027-01-20T10:00:00-08:00",
+      "endAt": "2027-01-20T12:00:00-08:00",
+      "registrationURL": "https://www.thevodojo.com/new-events/get-to-know-vo-ready-set-book-2027-with-valorie-hubbard"
     },
     {
       "id": "vodojo-3adb9f5bd4a1",
